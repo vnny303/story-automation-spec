@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+credentials/
+oauth-client.json
+application_default_credentials.json
+data/*.xlsx
+data/
+logs/
+*.log
