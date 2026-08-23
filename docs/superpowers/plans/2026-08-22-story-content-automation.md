@@ -38,7 +38,7 @@
 - Produces: `StoryIdea`, `Chapter`, `StoryDraft`, `StoryRecord`, `ValidationIssue`, `validate_story_idea`, `validate_story_draft`, `validate_story_record`, `build_story_record`, `SpreadsheetMapper`.
 
 - [x] Write failing validator tests for valid five chapters, four chapters, six chapters, empty opening, empty chapter, duplicate number, wrong order, and invalid idea.
-- [x] Run `pytest tests/unit/test_validators.py -v` and confirm module import failure.
+- [x] Run `python -m pytest tests/unit/test_validators.py -v` and confirm module import failure.
 - [x] Implement domain models, exceptions, and validators.
 - [x] Run validator tests and confirm pass.
 - [x] Write failing record builder tests for ID pattern, timestamp, chapter flattening, and deterministic full story.

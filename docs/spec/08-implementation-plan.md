@@ -20,7 +20,7 @@ Exit:
 ```text
 project installs
 package imports
-pytest starts
+test runner starts via python -m pytest
 ```
 
 ## Phase 1 — Config
@@ -255,7 +255,7 @@ Document:
 Run:
 
 ```text
-pytest
+python -m pytest
 Excel E2E
 Google Sheets E2E
 empty input test
